@@ -10,9 +10,11 @@ tags: ["presentations"]
 
 ### Original Research
 
-+ Organiser & Discussant, “Futures of AI in History Research,” AAS, Boston, 2027.
++ [Organiser & Discussant, “Futures of AI in History Research,” AAS, Boston, 2027.](https://asianstudies.secure-platform.com/a/solicitations/8/sessiongallery/schedule/items/576)
 
-+ “The Orbital Kodak: Automated 3D Reconstruction from Cold War Reconnaissance Imagery,” HK Association for Digital Humanities Conference, Education University, Hong Kong, 2027.
++ “Prosopographic Databases for East Asian History: Past Lessons and Future Prospects,” Digital Humanities, Transcultural Dialogues and Overseas Students in Modern China, Hong Kong, 2027.
+
++ [“The Orbital Kodak: Automated 3D Reconstruction from Cold War Reconnaissance Imagery,” HK Association for Digital Humanities Conference, Education University, Hong Kong, 2027.](https://2027.hkadh.org/#programme)
 
 + [“Vergangene Welten: Verortung chinesischer Räume auf Spionage-Aufnahmen des Kalten Kriegs“ [Past Worlds: Locating Chinese Spaces on Cold War Spy Footage], DVCS, Göttingen, 2026.](https://events.gwdg.de/event/1481/program)
 
